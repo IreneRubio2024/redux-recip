@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/app/store.ts","./src/features/favorites/favoritesslice.ts","./src/features/recipes/recipesapi.ts","./src/types/recipe.ts"],"version":"5.8.3"}
